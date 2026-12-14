@@ -21,5 +21,18 @@
 				"/usr/bin/upsc *": [ "exec" ]
 			}
 		}
+	},
+	"luci-app-ups-status": {
+		"description": "Grant access to the UPS Status page",
+		"read": {
+			"ubus": {
+				"file": [ "exec" ]
+			},
+			"file": {
+				"/usr/bin/upsc": [ "exec" ],
+				"/usr/bin/upsc -l": [ "exec" ],
+				"/usr/bin/upsc *": [ "exec" ]
+			}
+		}
 	}
 }

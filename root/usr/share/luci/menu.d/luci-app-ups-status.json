@@ -1,0 +1,13 @@
+{
+	"admin/status/ups": {
+		"title": "UPS Status",
+		"order": 5,
+		"action": {
+			"type": "view",
+			"path": "status/ups"
+		},
+		"depends": {
+			"acl": [ "luci-app-ups-status" ]
+		}
+	}
+}

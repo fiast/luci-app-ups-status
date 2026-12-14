@@ -20,7 +20,7 @@ import time
 import zlib
 
 PKG_NAME = "luci-app-ups-status"
-PKG_VERSION = "1.0.0"
+PKG_VERSION = "1.1.0"
 PKG_RELEASE = "1"
 PKG_ARCH = "noarch"
 PKG_DESCRIPTION = "LuCI UPS status widget for the overview page (NUT upsc)"

@@ -16,12 +16,18 @@
 * температура, автономия, модель и серийный номер;
 * время последнего опроса и версия NUT.
 
+Плюс отдельная страница **Status → UPS Status** с подробной расшифровкой: карточки
+ключевых параметров, таблицы «Устройство / Батарея / Вход / Выход / Самопроверка»,
+блок «как в Zabbix» со значениями APC MIB (`upsBasicBatteryStatus`,
+`upsBasicOutputStatus`, `upsAdvInputLineFailCause` и т.д.) и полный список
+переменных NUT.
+
 ## Установка
 
 Пакет `noarch`, подходит для OpenWrt 24.10 / 25.x (пакетный менеджер `apk`):
 
 ```sh
-apk add --allow-untrusted luci-app-ups-status-1.0.0-r1.apk
+apk add --allow-untrusted luci-app-ups-status-1.1.0-r1.apk
 ```
 
 Пакет не подписан, поэтому нужен `--allow-untrusted`.
