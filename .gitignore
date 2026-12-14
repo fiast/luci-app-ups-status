@@ -1,0 +1,8 @@
+# артефакты сборки
+dist/
+.build-stage/
+*.apk
+
+# python
+__pycache__/
+*.pyc

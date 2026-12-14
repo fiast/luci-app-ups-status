@@ -1,0 +1,25 @@
+{
+	"ups-status": {
+		"description": "Grant access to UPS status (upsc) for the overview widget",
+		"read": {
+			"ubus": {
+				"file": [ "exec" ]
+			},
+			"file": {
+				"/usr/bin/upsc": [ "exec" ],
+				"/usr/bin/upsc -l": [ "exec" ],
+				"/usr/bin/upsc *": [ "exec" ]
+			}
+		},
+		"write": {
+			"ubus": {
+				"file": [ "exec" ]
+			},
+			"file": {
+				"/usr/bin/upsc": [ "exec" ],
+				"/usr/bin/upsc -l": [ "exec" ],
+				"/usr/bin/upsc *": [ "exec" ]
+			}
+		}
+	}
+}
